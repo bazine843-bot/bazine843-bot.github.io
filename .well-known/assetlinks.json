@@ -1,1 +1,9 @@
 
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bazine843_bot.twa",
+        "sha256_cert_fingerprints": ["EA:AF:26:03:FF:E6:19:48:C9:C1:33:66:2E:FD:9D:41:64:FD:A7:AA:0E:D1:DB:A9:2B:E7:62:62:94:CC:49:E4"]
+      }
+    }]
